@@ -1,0 +1,16 @@
+  @import "tailwindcss";
+  
+:root {
+  --breakpoint-xs: 375px;
+  --breakpoint-sm: 425px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1440px;
+  --breakpoint-2xl: 1920px;
+  --breakpoint-3xl: 2560px;
+
+}
+.font-poppins {
+  font-family: 'Poppins', sans-serif !important;}
+  .font-roboto {
+  font-family: 'Roboto', sans-serif !important;}
